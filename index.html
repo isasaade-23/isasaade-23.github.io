@@ -7,70 +7,80 @@
 <meta name="description" content="Isabela Venancio da Silva, doutoranda em Saúde Pública na FSP/USP e pesquisadora do LABDAPS. Perfis acadêmicos e contato.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&family=Atkinson+Hyperlegible+Mono:wght@200..800&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --fundo: #F6F2EE;
-    --botao: #3D5A80;
-    --titulo: #1F3050;
-    --secundario: #6B7280;
-    --coral: #EE6C4D;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--fundo);
-    color: var(--titulo);
-    font-family: 'Lato', sans-serif;
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    padding: 56px 20px 40px;
-  }
-  main { width: 100%; max-width: 440px; text-align: center; }
-  h1 {
-    font-weight: 300;
-    font-size: clamp(2rem, 9vw, 2.75rem);
-    line-height: 1.15;
-    margin: 0;
-    color: var(--titulo);
-  }
-  .traco { width: 48px; height: 3px; background: var(--coral); border: 0; margin: 20px auto; }
-  .sub { color: var(--secundario); font-size: 1rem; line-height: 1.5; margin: 0 0 36px; }
-  nav { display: flex; flex-direction: column; gap: 12px; }
-  a.btn {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    box-shadow: 0 1px 0 #E4DED6, 0 6px 16px rgba(31, 48, 80, .12);
-    transition: transform .15s ease, background .15s ease;
-    padding: 16px 20px;
-    background: var(--botao);
-    color: #fff;
-    text-decoration: none;
-    font-weight: 700;
-    font-size: 1rem;
-    letter-spacing: .02em;
-    border-radius: 10px;
-  }
-  a.btn::after { content: "\2192"; font-weight: 400; opacity: .75; }
-  a.btn:hover, a.btn:focus-visible { background: var(--titulo); transform: translateY(-1px); }
-  a.btn:focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; }
+:root {
+  --font-sans: 'Atkinson Hyperlegible Next', system-ui, 'Segoe UI', sans-serif;
+  --font-mono: 'Atkinson Hyperlegible Mono', ui-monospace, Consolas, monospace;
+  --creme: #F0D3AE;
+  --creme-claro: #F8E8D0;
+  --malva: #6D574F;
+  --laranja: #B53C12;
+  --verde-texto: #2C5E3F;
+  --taupe: #AA835C;
+  --ocre: #EFCA86;
+  --tinta: #2B211E;
+  --fio: 1px;
+  --traco: 3px;
+  --curva: 96px;
+  --measure: 66ch;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--creme);
+  color: var(--tinta);
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 1.65;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 48px 20px;
+}
+main { width: 100%; max-width: 560px; }
+.bloco {
+  background: var(--malva);
+  color: var(--creme-claro);
+  padding: 40px 32px 36px;
+  border-top-right-radius: var(--curva);
+}
+.rotulo { font-family: var(--font-mono); font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ocre); }
+h1 { font-weight: 300; font-size: clamp(2rem, 8vw, 2.75rem); line-height: 1.12; margin: 12px 0 0; }
+.traco { width: 56px; height: var(--traco); background: var(--laranja); border: 0; margin: 22px 0 16px; }
+.sub { font-size: 1rem; line-height: 1.5; max-width: var(--measure); }
+nav { margin-top: 32px; border-top: var(--traco) solid var(--laranja); }
+a.link {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 16px 4px;
+  border-bottom: var(--fio) solid var(--malva);
+  color: var(--tinta);
+  text-decoration: none;
+  font-weight: 700;
+}
+a.link span { font-family: var(--font-mono); font-weight: 400; font-size: .8rem; color: var(--malva); }
+a.link:hover, a.link:focus-visible { background: var(--creme-claro); color: var(--laranja); }
+a.link:focus-visible { outline: var(--traco) solid var(--laranja); outline-offset: -3px; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Isabela Venancio da Silva</h1>
-  <hr class="traco">
-  <p class="sub">Doutoranda em Saúde Pública · FSP/USP · LABDAPS</p>
+  <header class="bloco">
+    <p class="rotulo">FSP/USP · LABDAPS</p>
+    <h1>Isabela Venancio da Silva</h1>
+    <hr class="traco">
+    <p class="sub">Doutoranda em Saúde Pública. Pesquisa em machine learning aplicado à saúde.</p>
+  </header>
   <nav>
-    <a class="btn" href="http://lattes.cnpq.br/7006765766090773" rel="noopener">Currículo Lattes</a>
-    <a class="btn" href="https://orcid.org/0000-0003-0156-7837" rel="noopener">ORCID</a>
-    <a class="btn" href="https://github.com/isasaade-23" rel="noopener">GitHub</a>
-    <a class="btn" href="https://www.linkedin.com/in/isabela-venancio-67530a260" rel="noopener">LinkedIn</a>
-    <a class="btn" href="https://www.researchgate.net/profile/Isabela-Venancio-Da-Silva" rel="noopener">ResearchGate</a>
-    <a class="btn" href="https://labdaps.fsp.usp.br/membro/isabela-venancio-da-silva" rel="noopener">LABDAPS</a>
-    <a class="btn" href="mailto:isa_venancio@usp.br">E-mail</a>
+    <a class="link" href="http://lattes.cnpq.br/7006765766090773" rel="noopener">Currículo Lattes <span>lattes.cnpq.br</span></a>
+    <a class="link" href="https://orcid.org/0000-0003-0156-7837" rel="noopener">ORCID <span>0000-0003-0156-7837</span></a>
+    <a class="link" href="https://github.com/isasaade-23" rel="noopener">GitHub <span>isasaade-23</span></a>
+    <a class="link" href="https://www.linkedin.com/in/isabela-venancio-67530a260" rel="noopener">LinkedIn <span>linkedin.com</span></a>
+    <a class="link" href="https://www.researchgate.net/profile/Isabela-Venancio-Da-Silva" rel="noopener">ResearchGate <span>researchgate.net</span></a>
+    <a class="link" href="https://labdaps.fsp.usp.br/membro/isabela-venancio-da-silva" rel="noopener">LABDAPS <span>labdaps.fsp.usp.br</span></a>
+    <a class="link" href="mailto:isa_venancio@usp.br">E-mail <span>isa_venancio@usp.br</span></a>
   </nav>
 </main>
 </body>
